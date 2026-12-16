@@ -1,31 +1,31 @@
 # README
 
-* Ruby version
+## Ruby version
 
-ruby 3.3
-rails 8.1.4
+ ruby 3.3
+ rails 8.1.4
 
-* System dependencies
+## System dependencies
 
 Requires docker
 
-* Configuration
+## Configuration
 
 docker compose up
 
-* Database creation
+## Database creation
 
 docker compose exec web bundle exec rails db:create db:migrate db:seed
 
-* Database initialization
+## Database initialization
 
 docker compose exec web bundle exec rails db:seed
 
-* How to run the test suite
+## How to run the test suite
 
 docker compose run --rm web rails test
 
-* Services (job queues, cache servers, search engines, etc.)
+## Services (job queues, cache servers, search engines, etc.)
 
 Client access: http://localhost:3000/
 
@@ -35,7 +35,3 @@ email: sandra@email.com  password: password123
 Backoffice access: http://localhost:3000/backoffice
 
 email: leila@salon.com   password: p123
-
-* Deployment instructions
-
-* ...
