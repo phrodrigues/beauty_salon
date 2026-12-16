@@ -1,0 +1,4 @@
+You can reset your password on
+<%= edit_backoffice_password_url(@stylist.password_reset_token) %>
+
+This link will expire in <%= distance_of_time_in_words(0, @stylist.password_reset_token_expires_in) %>.

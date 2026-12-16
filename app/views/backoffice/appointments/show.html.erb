@@ -1,0 +1,13 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @appointment %>
+
+<div>
+  <%= button_to "Schedule this appointment", schedule_backoffice_appointment_path(@appointment),method: :patch %>
+  <%= button_to "Conclude this appointment", conclude_backoffice_appointment_path(@appointment),method: :patch %>
+  <%= button_to "Cancel this appointment", cancel_backoffice_appointment_path(@appointment),method: :patch,
+    data: { turbo_confirm: "Cancel this appointment?" } %>
+  <%= link_to "Edit this appointment", edit_backoffice_appointment_path(@appointment) %> |
+  <%= link_to "Back to appointments", backoffice_appointments_path %>
+
+</div>

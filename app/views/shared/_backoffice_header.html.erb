@@ -1,0 +1,15 @@
+<header class="site-header">
+  <nav class="site-nav">
+    <strong>Backoffice Beuty Salon</strong>
+    <% if backoffice_authenticated? %>
+      <%= link_to "Appointments", backoffice_appointments_path,
+          class: ("active" if request.path.start_with?("/backoffice/appointments")) %>
+      <%= link_to "Clients", backoffice_clients_path,
+          class: ("active" if request.path.start_with?("/backoffice/clients")) %>
+      <%= link_to "Services", backoffice_services_path,
+          class: ("active" if request.path.start_with?("/backoffice/services")) %>
+      <span><%= Current.stylist.email_address %></span>
+      <%= button_to "Sign out", backoffice_session_path, method: :delete %>
+    <% end %>
+  </nav>
+</header>

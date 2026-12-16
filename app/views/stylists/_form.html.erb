@@ -1,0 +1,37 @@
+<%= form_with(model: stylist) do |form| %>
+  <% if stylist.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(stylist.errors.count, "error") %> prohibited this stylist from being saved:</h2>
+
+      <ul>
+        <% stylist.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :name, style: "display: block" %>
+    <%= form.text_field :name %>
+  </div>
+
+  <div>
+    <%= form.label :email_address, style: "display: block" %>
+    <%= form.text_field :email_address %>
+  </div>
+
+  <div>
+    <%= form.label :specialty, style: "display: block" %>
+    <%= form.text_field :specialty %>
+  </div>
+
+  <div>
+    <%= form.label :active, style: "display: block" %>
+    <%= form.checkbox :active %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

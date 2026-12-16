@@ -1,0 +1,27 @@
+<div id="<%= dom_id appointment %>">
+  <div>
+    <strong>Client:</strong>
+    <%= appointment.client.name %>
+  </div>
+
+  <div>
+    <strong>Stylist:</strong>
+    <%= appointment.stylist.name %>
+  </div>
+
+  <div>
+    <strong>Service:</strong>
+    <%= appointment.service.name %>
+  </div>
+
+  <div>
+    <strong>Starts at:</strong>
+    <%= appointment.starts_at.in_time_zone("Brasilia") %>
+  </div>
+
+  <div>
+    <strong>Status:</strong>
+    <%= appointment.status %>
+  </div>
+
+</div>

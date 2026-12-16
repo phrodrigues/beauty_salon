@@ -1,0 +1,11 @@
+<% content_for :title, "New stylist" %>
+
+<h1>New stylist</h1>
+
+<%= render "form", stylist: @stylist %>
+
+<br>
+
+<div>
+  <%= link_to "Back to stylists", backoffice_stylists_path %>
+</div>

@@ -1,0 +1,13 @@
+<header class="site-header">
+  <nav class="site-nav">
+    <strong>Beuty Salon</strong>
+    <% if authenticated? %>
+      <%= link_to "Appointments", appointments_path,
+          class: ("active" if request.path.start_with?("/appointments")) %>
+      <span><%= Current.client.email_address %></span>
+      <%= button_to "Sign out", session_path, method: :delete %>
+    <% else %>
+      <%= link_to "Sign in", new_session_path %>
+    <% end %>
+  </nav>
+</header>
